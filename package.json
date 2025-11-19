@@ -1,0 +1,14 @@
+{
+  "name": "car-rental-system",
+  "version": "1.0.0",
+  "description": "Car Rental Management System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "papaparse": "^5.4.1",
+    "cors": "^2.8.5"
+  }
+}

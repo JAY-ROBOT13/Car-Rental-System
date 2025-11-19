@@ -1,0 +1,5 @@
+id,brand,model,price_per_day,status
+1,Maruti,Swift,1200.00,available
+2,Hyundai,i20,1500.00,available
+3,Tata,Nexon,2000.00,booked
+4,Honda,City,2500.00,available
